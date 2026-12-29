@@ -19,4 +19,4 @@ I'm not a physicist or an astronomer. I work with public data, simulations and A
 
 ## Contact
 
-For consulting work, research collaboration or corrections to my research, use the contact form at [inzinity.com.au](https://inzinity.com.au).
+For consulting work, research collaboration or corrections, use the contact form at [inzinity.com.au](https://inzinity.com.au).
