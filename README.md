@@ -1,6 +1,6 @@
 # Stefan Zvonar
 
-**Technical consultant and independent researcher** · Brisbane, Australia · [inzinity.com.au](https://inzinity.com.au)
+**Technical consultant and independent researcher** · Brisbane, Australia ·
 
 I'm the principal consultant at [Inzinity](https://inzinity.com.au), a consulting and contracting company that builds software, data systems and AI agents. In my own time I delve into areas of physics and astronomy that interest me, using public data and simulations.
 
