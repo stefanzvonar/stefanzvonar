@@ -1,12 +1,22 @@
-# Hi, I'm Stefan
+# Stefan Zvonar
 
-I'm a technical consultant and independent researcher in Brisbane, Australia.
+**Technical consultant and independent researcher** · Brisbane, Australia · [inzinity.com.au](https://inzinity.com.au)
 
-**Consulting.** I run Inzinity, my consulting and contracting company. One of its open projects is [pazz](https://github.com/inzinity/pazz-cli), which lets AI coding agents use secrets without seeing them.
+I run [Inzinity](https://inzinity.com.au), a consulting and contracting company that builds software, data systems and AI agents. In my own time I use the same skills to test open questions in physics and astronomy.
 
-**Research.** I'm not a physicist or an astronomer. I use my software background to test questions in physics and astronomy with public data and simulations. I work with AI, say so, and publish the weak spots along with the results.
+## Consulting
 
-- **Do galaxies prefer one spin direction?** A recount in James Webb images. I found no preferred direction. It has not been reviewed by an astronomer.
-- **Does hidden light exist?** Early design work on a laser search for hidden photons, a kind of particle that has been proposed but never seen.
+- **Software:** web apps, APIs, internal tools and integrations
+- **Data:** pipelines, warehouses, reporting and migrations
+- **AI:** agents and language-model features that connect to a team's own tools and data
 
-Corrections from people who know these fields are very welcome.
+To discuss a project, use the contact form at [inzinity.com.au](https://inzinity.com.au).
+
+## Research
+
+I'm not a physicist or an astronomer. I work with public data, simulations and AI tools, and I report the weak spots along with the results.
+
+- **Do galaxies prefer one spin direction?** A recount in James Webb images found no preferred direction. It has not been reviewed by an astronomer, and the write-up isn't public yet.
+- **Do hidden photons exist?** Early design work on a laser search for a particle that has been proposed but never seen.
+
+Corrections from people who know these fields are welcome.
