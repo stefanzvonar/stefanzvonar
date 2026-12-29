@@ -2,7 +2,7 @@
 
 **Technical consultant and independent researcher** · Brisbane, Australia · [inzinity.com.au](https://inzinity.com.au)
 
-I run [Inzinity](https://inzinity.com.au), a consulting and contracting company that builds software, data systems and AI agents. In my own time I use the same skills to test open questions in physics and astronomy.
+I'm the principal consultant at [Inzinity](https://inzinity.com.au), a consulting and contracting company that builds software, data systems and AI agents. In my own time I use the same skills to test open questions in physics and astronomy.
 
 ## Consulting
 
