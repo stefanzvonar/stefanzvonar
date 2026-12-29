@@ -10,8 +10,6 @@ I run [Inzinity](https://inzinity.com.au), a consulting and contracting company 
 - **Data:** pipelines, warehouses, reporting and migrations
 - **AI:** agents and language-model features that connect to a team's own tools and data
 
-To discuss a project, use the contact form at [inzinity.com.au](https://inzinity.com.au).
-
 ## Research
 
 I'm not a physicist or an astronomer. I work with public data, simulations and AI tools, and I report the weak spots along with the results.
@@ -19,4 +17,6 @@ I'm not a physicist or an astronomer. I work with public data, simulations and A
 - **Do galaxies prefer one spin direction?** A recount in James Webb images found no preferred direction. It has not been reviewed by an astronomer, and the write-up isn't public yet.
 - **Do hidden photons exist?** Early design work on a laser search for a particle that has been proposed but never seen.
 
-Corrections from people who know these fields are welcome.
+## Contact
+
+For consulting work, research collaboration or corrections to my research, use the contact form at [inzinity.com.au](https://inzinity.com.au).
